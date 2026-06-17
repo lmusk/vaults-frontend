@@ -1,0 +1,18 @@
+export default {
+  get_allusers: '/usermanage/getall',
+  get_users: '/usermanage/get',
+  create_user: '/usermanage/create',
+  update_user: '/usermanage/update',
+  delete_user: '/usermanage/delete',
+  reset_pass: '/usermanage/resetpass',
+  reset_expdate: '/usermanage/reset_expdate',
+  is_currentpassword: '/usermanage/is_currentpassword',
+  enable_twostep: '/usermanage/enable_twostep',
+  clear_twostep: '/usermanage/clear_twostep',
+  update_profile: '/usermanage/update_profile',
+  upload_avatar: '/usermanage/upload_avatar',
+  delete_profile: '/usermanage/delete_profile',
+  change_checkerstatus: '/usermanage/change_checkerstatus',
+  export_customer: '/usermanage/export_customer',
+  get_org_users: '/usermanage/get_org_users',
+}

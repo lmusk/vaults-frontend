@@ -1,0 +1,18 @@
+export default {
+    import_materstatement: '/accountmanage/importMasterStatement',
+    get_materstatement: '/accountmanage/getMasterStatement',
+    get_materstatement_dashboard: '/accountmanage/getMasterStatementDashboard',
+    export_masterstatement: '/accountmanage/exportMasterStatement',
+    export_masterstatement_with_query: '/accountmanage/exportMasterStatementWithQuery',
+    update_masterstatement: '/accountmanage/updateMasterStatement',
+    delete_masterstatement: '/accountmanage/deleteMasterStatement',
+    create_masterstatement: '/accountmanage/createMasterStatement',
+    create_masterstatement_with_payment: '/accountmanage/createMasterStatementWithPayment',
+    create_masterstatement_with_owntocustomer: '/accountmanage/createMasterStatementWithOwntocustomer',
+    create_masterstatement_with_stablecoin: '/accountmanage/createMasterStatementWithStableCoin',
+    create_masterstatement_with_vatova: '/accountmanage/createMasterStatementWithVatova',
+    process_masterstatement: '/accountmanage/processMasterstatement',
+    getWalletbalance_byvaaccountid: '/accountmanage/getWalletbalance_byvaaccountid',
+    change_flagged_mark: '/accountmanage/changeFlaggedMark',
+    update_masterstatement_invoicefile: '/accountmanage/update_masterstatement_invoicefile',
+}

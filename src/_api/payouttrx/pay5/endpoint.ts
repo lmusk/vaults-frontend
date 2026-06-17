@@ -1,0 +1,15 @@
+export default {
+  get: '/payouttrx/get',
+  psp: '/payouttrx/getPSPnames',
+  check: '/payouttrx/check-status',
+  checkBalance: '/payouttrx/check-balance',
+  checkBalance_p5: '/payouttrx/check-balance-p5',
+  checkBalance_icep: '/payouttrx/check-balance-icep',
+  add: '/payouttrx/add',
+  edit: '/payouttrx/edit',
+  del: '/payouttrx/delete',
+  export: '/payouttrx/export',
+  exportdownloadtemplate: '/payouttrx/exportdownloadtemplate',
+  initMerchant: '/payouttrx/merchant',
+  import: '/payouttrx/import',
+}
